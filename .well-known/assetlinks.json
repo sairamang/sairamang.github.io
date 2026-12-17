@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sairamang.calculator",
+      "sha256_cert_fingerprints": ["11:0A:0A:C7:8C:8D:4F:14:C0:C3:59:05:B2:B3:35:45:2E:27:A7:87:7A:CD:2E:8F:0C:E2:B5:11:3C:3B:28:B7"]
+    }
+  }
+]
